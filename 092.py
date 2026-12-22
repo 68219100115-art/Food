@@ -55,7 +55,7 @@ price = prices[ticket]
 total = price * quantity
 
 st.write("ราคาต่อเมนู: ",price,"บาท")
-st.write("จำนวน: ",quantity,"ใบ")
+st.write("จำนวน: ",quantity,"จาน")
 st.subheader(f"ยอดรวม{total:,}บาท")
 st.divider()
 #การยืนยันคำสั่งซื้อ
