@@ -51,7 +51,7 @@ quantity = st.number_input(
 )
 
 #คำนวณราคาอาหาร
-price = prices[food]
+price = prices[ticket]
 total = price * quantity
 
 st.write("ราคาต่อเมนู: ",price,"บาท")
